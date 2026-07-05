@@ -1,0 +1,18 @@
+sensors:
+  vibration_mm_s:
+    unit: mm/s RMS
+    warning: 4.5
+    alarm: 7.1
+  bearing_temp_c:
+    unit: degC
+    warning: 80.0
+    alarm: 90.0
+  discharge_pressure_bar:
+    unit: bar(g)
+    warning: 10.5
+    alarm: 11.5
+  motor_current_a:
+    unit: A
+    warning: 46.0
+    alarm: 52.0
+

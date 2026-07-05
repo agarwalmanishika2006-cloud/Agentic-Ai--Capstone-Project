@@ -1,0 +1,5 @@
+asset_id,asset_name,asset_type,site,area,service,criticality,manufacturer,model
+P-101,Boiler Feedwater Pump A,centrifugal pump,North River Plant,Utilities,boiler feedwater,A,HydroMax,HM-250
+P-102,Boiler Feedwater Pump B,centrifugal pump,North River Plant,Utilities,boiler feedwater,A,HydroMax,HM-250
+C-204,Instrument Air Compressor,rotary screw compressor,North River Plant,Utilities,instrument air,A,AirCore,AC-90
+

@@ -1,0 +1,3 @@
+[console_scripts]
+plantops = plantops_guardian.cli:main
+plantops-mcp = plantops_guardian.mcp.server:main

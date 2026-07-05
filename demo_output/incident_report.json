@@ -1,0 +1,479 @@
+{
+  "request": {
+    "asset_id": "P-101",
+    "question": "Diagnose the abnormal condition, assess whether operation can continue, and recommend safe next actions.",
+    "data_dir": "/Users/manishikaagarwal/Documents/Codex/2026-06-29/hi/work/plantops_guardian/data",
+    "output_dir": "/Users/manishikaagarwal/Documents/Codex/2026-06-29/hi/work/plantops_guardian/demo_output",
+    "provider": "offline",
+    "approval_mode": "auto_approve",
+    "requested_at": "2026-07-04T23:16:06.340764"
+  },
+  "asset": {
+    "asset_id": "P-101",
+    "asset_name": "Boiler Feedwater Pump A",
+    "asset_type": "centrifugal pump",
+    "site": "North River Plant",
+    "area": "Utilities",
+    "service": "boiler feedwater",
+    "criticality": "A",
+    "manufacturer": "HydroMax",
+    "model": "HM-250"
+  },
+  "telemetry_result": {
+    "agent": "telemetry_agent",
+    "status": "SUCCESS",
+    "summary": "Analysed 48 timestamped samples for P-101. Detected 4 abnormal signal(s): Vibration alarm, Bearing temperature alarm, Discharge pressure statistical anomaly, Motor current warning.",
+    "findings": [
+      {
+        "finding_id": "TEL-D6900CE",
+        "agent": "telemetry_agent",
+        "severity": "CRITICAL",
+        "title": "Vibration alarm",
+        "description": "Latest vibration_mm_s is 8.39 mm/s RMS; baseline median 2.27, robust z-score 142.23, alarm limit 7.10.",
+        "evidence": [
+          {
+            "source": "sensor_readings.csv",
+            "detail": "Latest sample for P-101",
+            "timestamp": "2026-07-04 09:55:00",
+            "value": 8.389,
+            "unit": "mm/s RMS"
+          }
+        ],
+        "recommendation": "Correlate this signal with maintenance history and the applicable SOP before intervention.",
+        "confidence": 0.95
+      },
+      {
+        "finding_id": "TEL-B1D9D36",
+        "agent": "telemetry_agent",
+        "severity": "CRITICAL",
+        "title": "Bearing temperature alarm",
+        "description": "Latest bearing_temp_c is 96.27 degC; baseline median 67.09, robust z-score 49.57, alarm limit 90.00.",
+        "evidence": [
+          {
+            "source": "sensor_readings.csv",
+            "detail": "Latest sample for P-101",
+            "timestamp": "2026-07-04 09:55:00",
+            "value": 96.266,
+            "unit": "degC"
+          }
+        ],
+        "recommendation": "Correlate this signal with maintenance history and the applicable SOP before intervention.",
+        "confidence": 0.95
+      },
+      {
+        "finding_id": "TEL-3221EC3",
+        "agent": "telemetry_agent",
+        "severity": "MEDIUM",
+        "title": "Discharge pressure statistical anomaly",
+        "description": "Latest discharge_pressure_bar is 9.90 bar(g); baseline median 9.36, robust z-score 7.49, alarm limit 11.50.",
+        "evidence": [
+          {
+            "source": "sensor_readings.csv",
+            "detail": "Latest sample for P-101",
+            "timestamp": "2026-07-04 09:55:00",
+            "value": 9.903,
+            "unit": "bar(g)"
+          }
+        ],
+        "recommendation": "Correlate this signal with maintenance history and the applicable SOP before intervention.",
+        "confidence": 0.8746497959183659
+      },
+      {
+        "finding_id": "TEL-CDB2C30",
+        "agent": "telemetry_agent",
+        "severity": "MEDIUM",
+        "title": "Motor current warning",
+        "description": "Latest motor_current_a is 48.23 A; baseline median 39.65, robust z-score 25.89, alarm limit 52.00.",
+        "evidence": [
+          {
+            "source": "sensor_readings.csv",
+            "detail": "Latest sample for P-101",
+            "timestamp": "2026-07-04 09:55:00",
+            "value": 48.227,
+            "unit": "A"
+          }
+        ],
+        "recommendation": "Correlate this signal with maintenance history and the applicable SOP before intervention.",
+        "confidence": 0.95
+      }
+    ],
+    "metrics": {
+      "vibration_mm_s": {
+        "current": 8.389,
+        "unit": "mm/s RMS",
+        "baseline_median": 2.274,
+        "robust_z": 142.2264655172418,
+        "recent_slope_per_sample": 0.4346538461538461,
+        "warning": 4.5,
+        "alarm": 7.1,
+        "status": "ALARM"
+      },
+      "bearing_temp_c": {
+        "current": 96.266,
+        "unit": "degC",
+        "baseline_median": 67.08850000000001,
+        "robust_z": 49.572352015111754,
+        "recent_slope_per_sample": 1.8158916083916115,
+        "warning": 80.0,
+        "alarm": 90.0,
+        "status": "ALARM"
+      },
+      "discharge_pressure_bar": {
+        "current": 9.903,
+        "unit": "bar(g)",
+        "baseline_median": 9.359,
+        "robust_z": 7.488326530612194,
+        "recent_slope_per_sample": 0.017195804195804566,
+        "warning": 10.5,
+        "alarm": 11.5,
+        "status": "NORMAL"
+      },
+      "motor_current_a": {
+        "current": 48.227,
+        "unit": "A",
+        "baseline_median": 39.6485,
+        "robust_z": 25.889030201342532,
+        "recent_slope_per_sample": 0.43814685314685375,
+        "warning": 46.0,
+        "alarm": 52.0,
+        "status": "WARNING"
+      }
+    },
+    "attempts": 1,
+    "error": null
+  },
+  "maintenance_result": {
+    "agent": "maintenance_agent",
+    "status": "SUCCESS",
+    "summary": "Reviewed 4 maintenance records; found 2 overdue open item(s).",
+    "findings": [
+      {
+        "finding_id": "MNT-7D6C832",
+        "agent": "maintenance_agent",
+        "severity": "HIGH",
+        "title": "Overdue maintenance: Bearing degradation",
+        "description": "Work order WO-26031 is 63 days overdue and remains OPEN.",
+        "evidence": [
+          {
+            "source": "maintenance_history.csv",
+            "detail": "Oil analysis requested after rising vibration | technician note: Sample taken but laboratory follow-up not attached",
+            "timestamp": "2026-03-02",
+            "value": null,
+            "unit": null
+          }
+        ],
+        "recommendation": "Review the overdue work scope before restarting or extending operation.",
+        "confidence": 0.96
+      },
+      {
+        "finding_id": "MNT-CA8D1CC",
+        "agent": "maintenance_agent",
+        "severity": "MEDIUM",
+        "title": "Overdue maintenance: Lubrication condition",
+        "description": "Work order WO-26044 is 26 days overdue and remains OPEN.",
+        "evidence": [
+          {
+            "source": "maintenance_history.csv",
+            "detail": "Inspect oil level and breather | technician note: Deferred during production campaign",
+            "timestamp": "2026-04-08",
+            "value": null,
+            "unit": null
+          }
+        ],
+        "recommendation": "Review the overdue work scope before restarting or extending operation.",
+        "confidence": 0.96
+      },
+      {
+        "finding_id": "MNT-37A01C6",
+        "agent": "maintenance_agent",
+        "severity": "MEDIUM",
+        "title": "Repeated failure mode: Bearing degradation",
+        "description": "The same failure mode appears in 2 maintenance records.",
+        "evidence": [
+          {
+            "source": "maintenance_history.csv",
+            "detail": "2 records tagged Bearing degradation",
+            "timestamp": null,
+            "value": null,
+            "unit": null
+          }
+        ],
+        "recommendation": "Check whether prior corrective work addressed the physical root cause rather than only the symptom.",
+        "confidence": 0.9
+      }
+    ],
+    "metrics": {
+      "records": 4,
+      "overdue_open_items": 2,
+      "repeated_failure_modes": {
+        "Bearing degradation": 2
+      }
+    },
+    "attempts": 1,
+    "error": null
+  },
+  "safety_result": {
+    "agent": "safety_sop_agent",
+    "status": "SUCCESS",
+    "summary": "Retrieved 6 SOP section(s), including 5 mandatory instruction(s).",
+    "findings": [
+      {
+        "finding_id": "SOP-DD77AF0",
+        "agent": "safety_sop_agent",
+        "severity": "INFO",
+        "title": "Mandatory instruction from pump_condition_monitoring.md",
+        "description": "This procedure applies to critical centrifugal pumps in continuous service. Operators shall trend vibration, bearing temperature, discharge pressure and motor current together. A single abnormal reading must be confirmed when practical, but multiple correlated abnormal signals shall be treated as a credible equipment condition.",
+        "evidence": [
+          {
+            "source": "pump_condition_monitoring.md",
+            "detail": "Retrieved section 3",
+            "timestamp": null,
+            "value": null,
+            "unit": null
+          }
+        ],
+        "recommendation": "Treat this instruction as a constraint on the final response; obtain site-authorized approval before field action.",
+        "confidence": 0.8045454545454546
+      },
+      {
+        "finding_id": "SOP-7AEF78D",
+        "agent": "safety_sop_agent",
+        "severity": "INFO",
+        "title": "Mandatory instruction from pump_condition_monitoring.md",
+        "description": "Pump vibration above 4.5 mm/s RMS requires an engineering review. Vibration at or above 7.1 mm/s RMS is the alarm limit. If alarm vibration is accompanied by bearing temperature above 90 degC, the operating authority must place the pump in a safe state and transfer service to the installed standby pump where available.",
+        "evidence": [
+          {
+            "source": "pump_condition_monitoring.md",
+            "detail": "Retrieved section 5",
+            "timestamp": null,
+            "value": null,
+            "unit": null
+          }
+        ],
+        "recommendation": "Treat this instruction as a constraint on the final response; obtain site-authorized approval before field action.",
+        "confidence": 0.8045454545454546
+      },
+      {
+        "finding_id": "SOP-3C59CBD",
+        "agent": "safety_sop_agent",
+        "severity": "INFO",
+        "title": "Mandatory instruction from pump_condition_monitoring.md",
+        "description": "The pump shall not return to unrestricted service until vibration and temperature are below their warning limits and the maintenance acceptance checklist is signed.",
+        "evidence": [
+          {
+            "source": "pump_condition_monitoring.md",
+            "detail": "Retrieved section 9",
+            "timestamp": null,
+            "value": null,
+            "unit": null
+          }
+        ],
+        "recommendation": "Treat this instruction as a constraint on the final response; obtain site-authorized approval before field action.",
+        "confidence": 0.7954545454545454
+      },
+      {
+        "finding_id": "SOP-DE2467A",
+        "agent": "safety_sop_agent",
+        "severity": "INFO",
+        "title": "Mandatory instruction from pump_condition_monitoring.md",
+        "description": "Inspection must include lubrication condition, bearing condition, coupling alignment, soft foot, hold-down bolts and evidence of hydraulic restriction. Do not diagnose bearing failure solely from one sensor. Record the as-found condition before corrective work.",
+        "evidence": [
+          {
+            "source": "pump_condition_monitoring.md",
+            "detail": "Retrieved section 7",
+            "timestamp": null,
+            "value": null,
+            "unit": null
+          }
+        ],
+        "recommendation": "Treat this instruction as a constraint on the final response; obtain site-authorized approval before field action.",
+        "confidence": 0.7863636363636364
+      },
+      {
+        "finding_id": "SOP-B541DF8",
+        "agent": "safety_sop_agent",
+        "severity": "INFO",
+        "title": "Mandatory instruction from lockout_tagout.md",
+        "description": "Before physical inspection of a rotating machine, authorized personnel must isolate electrical, hydraulic and process energy sources using the site lockout/tagout procedure. Stop commands from analytical software are not permitted. Isolation and restart remain the responsibility of the site operating authority.",
+        "evidence": [
+          {
+            "source": "lockout_tagout.md",
+            "detail": "Retrieved section 2",
+            "timestamp": null,
+            "value": null,
+            "unit": null
+          }
+        ],
+        "recommendation": "Treat this instruction as a constraint on the final response; obtain site-authorized approval before field action.",
+        "confidence": 0.7772727272727272
+      }
+    ],
+    "metrics": {
+      "query": "centrifugal pump boiler feedwater vibration temperature isolation shutdown Diagnose the abnormal condition, assess whether operation can continue, and recommend safe next actions.",
+      "retrieved_sections": [
+        {
+          "source": "pump_condition_monitoring.md",
+          "section": 3,
+          "score": 0.2727272727272727,
+          "text": "This procedure applies to critical centrifugal pumps in continuous service. Operators shall trend vibration, bearing temperature, discharge pressure and motor current together. A single abnormal reading must be confirmed when practical, but multiple correlated abnormal signals shall be treated as a credible equipment condition."
+        },
+        {
+          "source": "pump_condition_monitoring.md",
+          "section": 5,
+          "score": 0.2727272727272727,
+          "text": "Pump vibration above 4.5 mm/s RMS requires an engineering review. Vibration at or above 7.1 mm/s RMS is the alarm limit. If alarm vibration is accompanied by bearing temperature above 90 degC, the operating authority must place the pump in a safe state and transfer service to the installed standby pump where available."
+        },
+        {
+          "source": "pump_condition_monitoring.md",
+          "section": 9,
+          "score": 0.22727272727272727,
+          "text": "The pump shall not return to unrestricted service until vibration and temperature are below their warning limits and the maintenance acceptance checklist is signed."
+        },
+        {
+          "source": "pump_condition_monitoring.md",
+          "section": 7,
+          "score": 0.18181818181818182,
+          "text": "Inspection must include lubrication condition, bearing condition, coupling alignment, soft foot, hold-down bolts and evidence of hydraulic restriction. Do not diagnose bearing failure solely from one sensor. Record the as-found condition before corrective work."
+        },
+        {
+          "source": "lockout_tagout.md",
+          "section": 2,
+          "score": 0.13636363636363635,
+          "text": "Before physical inspection of a rotating machine, authorized personnel must isolate electrical, hydraulic and process energy sources using the site lockout/tagout procedure. Stop commands from analytical software are not permitted. Isolation and restart remain the responsibility of the site operating authority."
+        },
+        {
+          "source": "pump_condition_monitoring.md",
+          "section": 1,
+          "score": 0.09090909090909091,
+          "text": "# Pump condition monitoring SOP"
+        }
+      ]
+    },
+    "attempts": 1,
+    "error": null
+  },
+  "root_causes": [
+    {
+      "cause": "Bearing degradation",
+      "probability": 0.7206856212654086,
+      "rationale": "Matched configured evidence terms: vibration, bearing, temperature, lubrication; prior=0.35, evidence score=3.35.",
+      "evidence_ids": [
+        "MNT-37A01C6",
+        "MNT-7D6C832",
+        "MNT-CA8D1CC",
+        "SOP-3C59CBD",
+        "SOP-7AEF78D",
+        "SOP-DD77AF0",
+        "SOP-DE2467A",
+        "TEL-B1D9D36",
+        "TEL-D6900CE"
+      ]
+    },
+    {
+      "cause": "Coupling misalignment",
+      "probability": 0.19640974457729307,
+      "rationale": "Matched configured evidence terms: vibration, alignment, coupling, motor current; prior=0.25, evidence score=2.05.",
+      "evidence_ids": [
+        "SOP-3C59CBD",
+        "SOP-7AEF78D",
+        "SOP-DD77AF0",
+        "SOP-DE2467A",
+        "TEL-CDB2C30",
+        "TEL-D6900CE"
+      ]
+    },
+    {
+      "cause": "Hydraulic restriction",
+      "probability": 0.05352789985900212,
+      "rationale": "Matched configured evidence terms: discharge pressure, restriction; prior=0.2, evidence score=0.75.",
+      "evidence_ids": [
+        "SOP-DD77AF0",
+        "SOP-DE2467A",
+        "TEL-3221EC3"
+      ]
+    },
+    {
+      "cause": "Instrumentation fault",
+      "probability": 0.02937673429829616,
+      "rationale": "Matched configured evidence terms: sensor; prior=0.15, evidence score=0.15.",
+      "evidence_ids": [
+        "SOP-DE2467A"
+      ]
+    }
+  ],
+  "critic_result": {
+    "agent": "skeptical_reviewer",
+    "status": "SUCCESS",
+    "summary": "Reviewed 12 findings from 3 specialists and 4 independent source(s). Risk is CRITICAL; continued operation is not supported by available evidence.",
+    "findings": [],
+    "metrics": {
+      "review": {
+        "risk_level": "CRITICAL",
+        "confidence": 0.8045,
+        "evidence_coverage": 1.0,
+        "contradictions": [],
+        "approval_required": true,
+        "safe_to_continue_operation": false,
+        "rationale": "Reviewed 12 findings from 3 specialists and 4 independent source(s). Risk is CRITICAL; continued operation is not supported by available evidence."
+      }
+    },
+    "attempts": 1,
+    "error": null
+  },
+  "review": {
+    "risk_level": "CRITICAL",
+    "confidence": 0.8045,
+    "evidence_coverage": 1.0,
+    "contradictions": [],
+    "approval_required": true,
+    "safe_to_continue_operation": false,
+    "rationale": "Reviewed 12 findings from 3 specialists and 4 independent source(s). Risk is CRITICAL; continued operation is not supported by available evidence."
+  },
+  "approval": {
+    "approved": true,
+    "approver": "demo_user",
+    "note": "Approved in explicit demo mode."
+  },
+  "work_order": {
+    "asset_id": "P-101",
+    "priority": "P1",
+    "title": "Inspect P-101 for Bearing degradation",
+    "status": "APPROVED",
+    "isolation_required": true,
+    "actions": [
+      "Transfer the asset to a safe operating state under the site operating authority.",
+      "Apply the site lockout/tagout procedure before physical inspection.",
+      "Inspect bearings, lubrication condition, alignment and coupling condition.",
+      "Record as-found vibration, temperature and lubricant observations.",
+      "Do not return the asset to service until acceptance checks are signed off."
+    ],
+    "evidence": [
+      "MNT-37A01C6",
+      "MNT-7D6C832",
+      "MNT-CA8D1CC",
+      "SOP-3C59CBD",
+      "SOP-7AEF78D",
+      "SOP-DD77AF0",
+      "SOP-DE2467A",
+      "TEL-B1D9D36",
+      "TEL-D6900CE"
+    ],
+    "estimated_downtime_hours": 4.0,
+    "approval_note": "Approved in explicit demo mode."
+  },
+  "report_path": "/Users/manishikaagarwal/Documents/Codex/2026-06-29/hi/work/plantops_guardian/demo_output/incident_report.md",
+  "json_path": "/Users/manishikaagarwal/Documents/Codex/2026-06-29/hi/work/plantops_guardian/demo_output/incident_report.json",
+  "trace": [
+    "Supervisor validated the incident request and dispatched three specialists in parallel.",
+    "Maintenance agent finished with status SUCCESS.",
+    "Safety/SOP agent finished with status SUCCESS.",
+    "Telemetry agent finished with status SUCCESS.",
+    "Root-cause agent fused the three evidence streams.",
+    "Skeptical reviewer checked evidence coverage, contradictions and operating risk.",
+    "A preliminary evidence report was written before any maintenance action.",
+    "Human approval gate returned approved=True.",
+    "Work-order agent created an approved P1 draft; no external system was modified.",
+    "Final Markdown and JSON reports were written."
+  ],
+  "errors": []
+}

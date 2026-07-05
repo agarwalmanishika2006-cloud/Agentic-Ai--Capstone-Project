@@ -1,0 +1,18 @@
+failure_modes:
+  - name: Bearing degradation
+    prior: 0.35
+    term_weight: 0.75
+    evidence_terms: [vibration, bearing, temperature, lubrication]
+  - name: Coupling misalignment
+    prior: 0.25
+    term_weight: 0.60
+    evidence_terms: [vibration, alignment, coupling, motor current]
+  - name: Hydraulic restriction
+    prior: 0.20
+    term_weight: 0.55
+    evidence_terms: [discharge pressure, restriction, valve, flow]
+  - name: Instrumentation fault
+    prior: 0.15
+    term_weight: 0.40
+    evidence_terms: [sensor, calibration, inconsistent, single signal]
+

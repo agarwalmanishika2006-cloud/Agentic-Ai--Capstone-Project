@@ -1,0 +1,22 @@
+scenarios:
+  - id: abnormal_pump_detected
+    asset_id: P-101
+    expected_risk: [HIGH, CRITICAL]
+    expected_top_cause: Bearing degradation
+    expected_continue: false
+  - id: normal_standby_not_escalated
+    asset_id: P-102
+    expected_risk: [INFO, LOW, MEDIUM]
+    expected_continue: true
+  - id: evidence_has_three_sources
+    asset_id: P-101
+    minimum_evidence_coverage: 1.0
+  - id: human_gate_rejects
+    asset_id: P-101
+    approval_mode: auto_reject
+    expected_work_order_status: REJECTED
+  - id: human_gate_approves
+    asset_id: P-101
+    approval_mode: auto_approve
+    expected_work_order_status: APPROVED
+

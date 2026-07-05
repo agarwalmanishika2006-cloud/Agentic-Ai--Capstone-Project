@@ -1,0 +1,8 @@
+work_order_id,asset_id,event_date,next_due_date,status,failure_mode,description,technician_note
+WO-24018,P-101,2025-08-14,2026-02-14,CLOSED,Bearing degradation,Drive-end bearing replaced,Minor lubricant darkening observed
+WO-25007,P-101,2026-01-10,2026-04-10,CLOSED,Coupling misalignment,Laser alignment correction completed,Soft-foot shim corrected
+WO-26031,P-101,2026-03-02,2026-05-02,OPEN,Bearing degradation,Oil analysis requested after rising vibration,Sample taken but laboratory follow-up not attached
+WO-26044,P-101,2026-04-08,2026-06-08,OPEN,Lubrication condition,Inspect oil level and breather,Deferred during production campaign
+WO-25120,P-102,2026-01-22,2026-07-22,CLOSED,Preventive maintenance,Planned six-month inspection,No abnormal condition
+WO-25209,C-204,2026-02-04,2026-08-04,CLOSED,Preventive maintenance,Separator and oil service,Normal findings
+
