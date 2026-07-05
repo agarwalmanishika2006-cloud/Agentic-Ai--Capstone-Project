@@ -2,11 +2,12 @@
 .venv/
 __pycache__/
 *.py[cod]
+*.egg-info/
 .pytest_cache/
 .ruff_cache/
 .coverage
 htmlcov/
 runs/
+demo_output/*/
 *.log
 .DS_Store
-
